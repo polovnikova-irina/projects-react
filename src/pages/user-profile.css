@@ -1,0 +1,11 @@
+.user {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.user__img {
+    width: 80px;
+    border-radius: 3px;
+    border-color: blue;
+}
