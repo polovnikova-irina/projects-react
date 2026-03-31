@@ -1,0 +1,35 @@
+.app {
+    min-height: 100vh;
+    background: #FCFCFC;
+}
+
+.wrapper {
+    max-width: 1272px;
+    margin: 0 auto;
+    padding: 48px 84px;
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        padding: 48px 40px;
+    }
+}
+
+@media (max-width: 375px) {
+    .wrapper {
+        padding: 24px 16px;
+    }
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 48px;
+}
+
+@media (max-width: 375px) {
+    .controls {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
