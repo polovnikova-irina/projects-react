@@ -1,0 +1,13 @@
+.block {
+    width: 200px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.red {
+    background: red;
+}
+
+.yellow {
+    background: yellow;
+}
