@@ -1,4 +1,4 @@
-import React, {createContext, useContext, useState} from "react";
+ъimport React, {createContext, useContext, useState} from "react";
 
 const ThemeContext = createContext(null);
 
@@ -64,7 +64,7 @@ export const App = () => {
             <h1>Context Example</h1>
 
             <p style={{color: "#888", marginBottom: 16}}>
-                theme и onToggleTheme больше не пробрасываются через все уровни
+                theme и onToggleTheme пробрасываются через 4 уровня!
             </p>
 
             <Page/>
