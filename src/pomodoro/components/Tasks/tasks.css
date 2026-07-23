@@ -1,0 +1,182 @@
+.tasks {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+.tasks__title {
+  margin: 0 0 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.tasks__add {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.tasks__input {
+  flex: 1;
+  height: 44px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 10px;
+  background: #f4f4f6;
+  font-size: 16px;
+  color: #111111;
+  outline: none;
+}
+
+.tasks__input::placeholder {
+  color: #7d7f8f;
+}
+
+.tasks__add-button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #050016;
+  color: #ffffff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.tasks__add-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.tasks__tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.tasks__tab {
+  padding: 10px 18px;
+  border: 1px solid #dedede;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #111111;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tasks__tab--active {
+  border-color: #050016;
+  background: #050016;
+  color: #ffffff;
+}
+
+.tasks__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tasks__item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 58px;
+  padding: 14px 18px;
+  border: 1px solid #e1e1e5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.tasks__item:hover {
+  border-color: #b9d7ff;
+  background: #f8fbff;
+}
+
+.tasks__item--completed .tasks__name,
+.tasks__item--completed .tasks__description {
+  color: #9aa0ae;
+}
+
+.tasks__checkbox {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #9aa0ae;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.tasks__checkbox:checked {
+  border-color: #00b85c;
+  background: #00b85c;
+}
+
+.tasks__checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  color: white;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tasks__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.tasks__name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.tasks__description {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6f7482;
+}
+
+.tasks__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tasks__edit,
+.tasks__delete {
+  border: none;
+  background: transparent;
+  color: #9197a6;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.tasks__edit:hover,
+.tasks__delete:hover {
+  color: #050016;
+}
+
+.tasks__empty {
+  margin: 24px 0 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #7d7f8f;
+}

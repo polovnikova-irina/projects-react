@@ -1,0 +1,103 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px 26px;
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.3);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+.modal__close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  line-height: 1;
+  color: #555;
+  cursor: pointer;
+}
+
+.modal__title {
+  margin: 0 0 18px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.modal__label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.modal__input,
+.modal__textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #f1f1f4;
+  font-size: 16px;
+  color: #111111;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.modal__textarea {
+  min-height: 82px;
+  resize: none;
+  font-family: inherit;
+}
+
+.modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.modal__button {
+  min-width: 110px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal__button--cancel {
+  border: 1px solid #dedede;
+  background: #ffffff;
+  color: #111111;
+}
+
+.modal__button--save {
+  border: 1px solid #050016;
+  background: #050016;
+  color: #ffffff;
+}

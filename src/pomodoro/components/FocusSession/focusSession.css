@@ -1,0 +1,107 @@
+.focus-session {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        'Segoe UI',
+        sans-serif;
+
+}
+
+.focus-session__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 360px;
+    padding: 30px 24px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.focus-session__phase {
+    margin: 0 0 12px;
+    color: #111827;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.focus-session__empty {
+    min-height: 42px;
+    margin: 0;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.focus-session__task {
+    min-height: 42px;
+    text-align: center;
+}
+
+.focus-session__task-name {
+    margin: 0 0 6px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.focus-session__task-description {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.focus-session__timer {
+    margin: 26px 0 24px;
+    color: #111111;
+    font-size: 68px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.focus-session__actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.focus-session__button {
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #111827;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition:
+            transform 0.15s,
+            background-color 0.15s;
+}
+
+.focus-session__button:disabled {
+    cursor: not-allowed;
+}
+
+.focus-session__button--primary {
+    border-color: #111827;
+    background: #111827;
+    color: #ffffff;
+}
+
+
+.focus-session__button--icon {
+    width: 36px;
+    padding: 0;
+    font-size: 18px;
+}
+
+.focus-session__completed {
+    margin: 28px 0 0;
+    color: #9ca3af;
+    font-size: 13px;
+}
