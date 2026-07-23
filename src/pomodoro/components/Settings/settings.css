@@ -1,0 +1,120 @@
+.settings {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        'Segoe UI',
+        sans-serif;
+}
+
+.settings__title {
+    margin: 0 0 24px;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.settings__group {
+    margin-bottom: 22px;
+}
+
+.settings__group-title {
+    margin: 0 0 12px;
+    color: #111827;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.settings__duration-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.settings__field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.settings__label,
+.settings__row-label {
+    color: #374151;
+    font-size: 12px;
+}
+
+.settings__input,
+.settings__small-input {
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    outline: none;
+    background: #f3f4f6;
+    color: #111827;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.settings__input:focus,
+.settings__small-input:focus {
+    border-color: #9ca3af;
+    background: #ffffff;
+}
+
+.settings__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    margin-bottom: 10px;
+    padding: 0 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+.settings__small-input {
+    width: 58px;
+    height: 30px;
+    text-align: center;
+}
+
+.settings__group--automation {
+    margin-top: 26px;
+}
+
+.settings__checkbox {
+    position: relative;
+    width: 34px;
+    height: 18px;
+    margin: 0;
+    appearance: none;
+    border-radius: 20px;
+    background: #d1d5db;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.settings__checkbox::after {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ffffff;
+    content: '';
+    transition: transform 0.2s;
+}
+
+.settings__checkbox:checked {
+    background: #111827;
+}
+
+.settings__checkbox:checked::after {
+    transform: translateX(16px);
+}

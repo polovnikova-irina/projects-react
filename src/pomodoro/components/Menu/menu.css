@@ -1,0 +1,43 @@
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto 32px;
+    padding: 4px;
+    background: #f1f2f4;
+    border-radius: 10px;
+}
+
+.menu__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu__button--active {
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.menu__button:hover {
+    background: #ffffff;
+}
+
+.menu__button:focus-visible {
+    outline: 2px solid #111827;
+    outline-offset: 2px;
+}
+
+.menu__icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
